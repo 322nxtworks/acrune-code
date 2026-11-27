@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "ARK85ZXQ4Z.com.acrune.code",
+          "ARK85ZXQ4Z.com.acrune.code.preview",
+          "ARK85ZXQ4Z.com.acrune.code.dev"
+        ],
+        "components": [{ "/": "/threads/*" }]
+      }
+    ]
+  }
+}

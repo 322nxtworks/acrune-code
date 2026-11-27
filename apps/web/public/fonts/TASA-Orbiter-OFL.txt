@@ -1,0 +1,4 @@
+TASA Orbiter
+Copyright 2023 The TASA Orbiter Project Authors (https://github.com/TASA-ID/TASA-Orbiter)
+Licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org
+Vendored from Google Fonts for offline use in Acrune Code.

@@ -8,6 +8,14 @@
 
 <p align="center"><em>An unofficial fork based on the <a href="https://github.com/pingdotgg/t3code">Acrune Code</a> source code. Not affiliated with or endorsed by T3 Tools Inc.</em></p>
 
+## Install on a Mac
+
+1. Download the DMG from [Releases](https://github.com/322nxtworks/acrune-code/releases/latest): `Acrune-Code-1.0.0-arm64.dmg` for Apple Silicon (M1 to M4), `Acrune-Code-1.0.0-x64.dmg` for Intel Macs. (Apple menu > About This Mac shows which chip you have.)
+2. Open the DMG and drag **Acrune Code** into Applications.
+3. The app is not notarized by Apple yet, so the first time: right-click **Acrune Code** in Applications, choose **Open**, then **Open** again. (Or open it once, then go to System Settings > Privacy & Security and click **Open Anyway**.) If macOS asks for your password to use the keychain, enter your Mac login password and click **Always Allow**. After that it opens normally.
+4. Install at least one agent you already pay for, such as [Claude Code](https://docs.anthropic.com/en/docs/claude-code), Codex or the [Grok CLI](https://x.ai/cli), and sign in to it. Acrune Code finds it automatically.
+5. For Team chats: Settings > Team chats, paste the team repository (ask Matt for access) and your name.
+
 ## What this fork adds
 
 - **Acrune branding.** Acrune name, mark and monochrome palette. Its own app ID and data folder (`~/.acrune-code`), so it runs next to an installed Acrune Code without sharing state.
